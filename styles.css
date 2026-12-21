@@ -846,7 +846,7 @@ details .details-body { padding: 0 16px 16px; color: var(--muted); font-size: 0.
 /* --- G1. Сравнение цены: три горизонтальные полосы ------------------------ */
 
 .viz {
-  margin: 0;
+  margin: 0 0 24px;
   max-width: 640px;
   padding: 20px 18px 16px;
   border: 1px solid var(--border);
@@ -854,15 +854,15 @@ details .details-body { padding: 0 16px 16px; color: var(--muted); font-size: 0.
   background: var(--surface);
 }
 .viz-svg { display: block; width: 100%; height: auto; }
-.viz-svg text { font-family: var(--font-sans); }
-.viz-lab { font-size: 13.5px; fill: var(--muted); }
-.viz-val { font: 650 14px var(--font-mono); fill: var(--text); }
+.viz-lab { font-family: var(--font-sans); font-size: 13.5px; fill: var(--muted); }
+.viz-val { font-family: var(--font-mono); font-size: 14px; font-weight: 650; fill: var(--text); }
 .viz-val--accent { fill: var(--accent); }
 .viz-track { fill: var(--surface-2); }
 .viz-bar--list { fill: #46586c; }
 .viz-bar--our { fill: var(--accent); }
 .viz-half { stroke: var(--accent-line); stroke-width: 1; stroke-dasharray: 3 4; }
-.viz-mark { font: 650 14px var(--font-mono); fill: var(--accent); }
+.viz-mark { font-family: var(--font-mono); font-size: 14px; font-weight: 650; fill: var(--accent); }
+.table-note + .viz { margin-top: 24px; }
 .viz-cap {
   margin: 14px 0 0;
   color: var(--dim);
@@ -941,9 +941,8 @@ details .details-body { padding: 0 16px 16px; color: var(--muted); font-size: 0.
   gap: 16px 22px;
   margin-bottom: 18px;
 }
-.seal-svg { display: block; flex: 0 0 auto; width: 160px; height: 160px; }
-.seal-svg--sm { width: 132px; height: 132px; }
-.seal-svg text { font-family: var(--font-sans); }
+.seal-svg { display: block; flex: 0 0 auto; width: 176px; height: 176px; }
+.seal-svg--sm { width: 144px; height: 144px; }
 .seal-copy { flex: 1 1 260px; min-width: 0; }
 .seal-copy h2, .seal-copy h3 { margin-top: 0; }
 .seal-copy p:last-child { margin-bottom: 0; }
@@ -957,8 +956,8 @@ details .details-body { padding: 0 16px 16px; color: var(--muted); font-size: 0.
   stroke-dasharray: 2 3;
   opacity: 0.75;
 }
-.seal-kicker { font: 650 10.5px var(--font-mono); letter-spacing: 2px; fill: var(--accent); }
-.seal-kicker--sub { font: 500 9.5px var(--font-mono); letter-spacing: 0.6px; fill: var(--muted); }
+.seal-kicker { font-family: var(--font-mono); font-size: 12px; font-weight: 650; letter-spacing: 2px; fill: var(--accent); }
+.seal-kicker--sub { font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.6px; fill: var(--muted); }
 .seal-med { fill: var(--accent-bg); stroke: var(--accent-line); stroke-width: 1; }
 .seal-check {
   fill: none;
@@ -967,7 +966,7 @@ details .details-body { padding: 0 16px 16px; color: var(--muted); font-size: 0.
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.seal-line { font: 650 13.5px var(--font-sans); fill: var(--text); }
+.seal-line { font-family: var(--font-sans); font-size: 15px; font-weight: 650; fill: var(--text); }
 .seal-line--accent { fill: var(--accent); }
 
 /* --- G4. Шаги «как это работает»: иконки и текстовые чипы ------------------ */

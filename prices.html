@@ -123,6 +123,33 @@
         Отдельные модели могут быть выведены из каталога — с уведомлением за 14&nbsp;дней;
         неиспользованный остаток баланса при этом сохраняется и расходуется на остальные модели.
       </p>
+
+      <!-- G1: цена против официального прайса и медианы рынка (компактная версия) -->
+      <figure class="viz">
+        <svg class="viz-svg" viewBox="0 0 440 156" role="img" aria-labelledby="viz2-t viz2-d">
+          <title id="viz2-t">Цена за 1M входных токенов класса Claude-Opus: официальный прайс 333,8 ₽, медиана рынка 333,8 ₽, LLM Access 166,89 ₽</title>
+          <desc id="viz2-d">Три горизонтальные полосы: официальный прайс — полная ширина, медиана рынка — та же полная ширина, LLM Access — половина ширины, отметка −50%.</desc>
+          <rect class="viz-track" x="0" y="24" width="440" height="18" rx="4"/>
+          <rect class="viz-bar--list" x="0" y="24" width="440" height="18" rx="4"/>
+          <text class="viz-lab" x="0" y="15">Официальный прайс провайдера</text>
+          <text class="viz-val" x="440" y="15" text-anchor="end">333,8 ₽ / 1M</text>
+          <rect class="viz-track" x="0" y="77" width="440" height="18" rx="4"/>
+          <rect class="viz-bar--list" x="0" y="77" width="440" height="18" rx="4"/>
+          <text class="viz-lab" x="0" y="68">Медиана рынка — столько же</text>
+          <text class="viz-val" x="440" y="68" text-anchor="end">333,8 ₽ / 1M</text>
+          <rect class="viz-track" x="0" y="130" width="440" height="18" rx="4"/>
+          <rect class="viz-bar--our" x="0" y="130" width="220" height="18" rx="4"/>
+          <text class="viz-lab" x="0" y="121">Мы — LLM Access</text>
+          <text class="viz-val viz-val--accent" x="440" y="121" text-anchor="end">166,89 ₽ / 1M</text>
+          <line class="viz-half" x1="220" y1="20" x2="220" y2="152"/>
+          <text class="viz-mark" x="228" y="144">−50%</text>
+        </svg>
+        <figcaption class="viz-cap">
+          Класс Claude-Opus (в витрину 6 моделей не входит), входные токены, ₽ за 1M:
+          официальный прайс провайдера — 333,8 ₽, медиана рынка — столько же;
+          наша цена — 166,89 ₽, вдвое ниже.
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -213,8 +240,8 @@
               <circle class="seal-med" cx="100" cy="86" r="23"/>
               <path class="seal-check" d="M89 86 l8 8 l15 -17"/>
               <text class="seal-kicker--sub" x="100" y="124" text-anchor="middle">ВОЗВРАТ ОСТАТКА</text>
-              <text class="seal-line" x="100" y="148" text-anchor="middle">не работает —</text>
-              <text class="seal-line seal-line--accent" x="100" y="165" text-anchor="middle">вернём деньги</text>
+              <text class="seal-line" x="100" y="146" text-anchor="middle">не работает —</text>
+              <text class="seal-line seal-line--accent" x="100" y="163" text-anchor="middle">вернём деньги</text>
             </svg>
             <h3>Возврат остатка</h3>
           </div>

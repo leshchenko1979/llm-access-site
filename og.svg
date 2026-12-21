@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-t og-d">
+  <title id="og-t">LLM Access — доступ к LLM, оплата в рублях, −50% от официального прайса</title>
+  <desc id="og-d">Превью ссылки: LLM Access. Доступ к LLM, оплата в рублях. −50% от официального прайса провайдеров. Пример цены: gpt-6-luna — 4,17 ₽ за 1M входных токенов.</desc>
+
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="72" y="44" width="1056" height="542" rx="20" fill="#151b23" stroke="#2a3441" stroke-width="2"/>
+
+  <text x="112" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="700" fill="#e6edf3">LLM<tspan fill="#4fb3ff"> </tspan>Access</text>
+  <text x="112" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#708093">Доступ к LLM · оплата в рублях</text>
+
+  <text x="104" y="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="196" font-weight="700" letter-spacing="-8" fill="#4fb3ff">−50%</text>
+  <text x="112" y="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="34" font-weight="600" fill="#e6edf3">от официального прайса провайдеров</text>
+  <text x="112" y="426" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" fill="#98a6b5">6 моделей · один API-ключ · оплата в рублях через СБП</text>
+
+  <rect x="104" y="458" width="992" height="100" rx="12" fill="#1b2330" stroke="#2a3441"/>
+  <text x="132" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#e6edf3">gpt-6-luna</text>
+  <text x="352" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" fill="#98a6b5">4,17 ₽ / 1M входных · 20,86 ₽ / 1M выходных</text>
+  <text x="132" y="536" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#4fb3ff">1 000 ₽ ≈ 239,8 млн входных токенов</text>
+
+  <text x="112" y="612" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#708093">llm-access.ru</text>
+  <text x="1088" y="612" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" fill="#98a6b5">возврат неиспользованного остатка</text>
+</svg>
