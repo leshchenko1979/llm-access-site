@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+<!-- impeccable-disable cream-palette: #F7F5EF is thermal paper on a dark desk, the shop's own material -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Доступ к LLM · оплата в рублях — оплата в рублях, OpenAI-совместимый API</title>
-<meta name="description" content="API-доступ к 6 языковым моделям по единой ставке за 1M токенов в рублях — на 50% ниже официального прайса провайдеров. OpenAI-совместимый endpoint, предоплаченный баланс, возврат неиспользованного остатка.">
+<title>LLM Access: доступ к языковым моделям по API, оплата в рублях</title>
+<meta name="description" content="Шесть языковых моделей по одному OpenAI-совместимому API. Цены вдвое ниже официального прайса провайдеров, оплата в рублях через СБП или картой, возврат неиспользованного остатка.">
 <link rel="stylesheet" href="styles.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LLM Access">
-<meta property="og:title" content="Доступ к LLM · оплата в рублях — оплата в рублях, OpenAI-совместимый API">
-<meta property="og:description" content="API-доступ к 6 языковым моделям по единой ставке за 1M токенов в рублях — на 50% ниже официального прайса провайдеров. OpenAI-совместимый endpoint, предоплаченный баланс, возврат неиспользованного остатка.">
+<meta property="og:title" content="LLM Access: доступ к языковым моделям по API, оплата в рублях">
+<meta property="og:description" content="Шесть языковых моделей по одному OpenAI-совместимому API. Цены вдвое ниже официального прайса провайдеров, оплата в рублях через СБП или картой, возврат неиспользованного остатка.">
 <meta property="og:url" content="https://llm-access.ru/">
 <meta property="og:image" content="https://llm-access.ru/og.svg">
 <meta property="og:image:type" content="image/svg+xml">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Доступ к LLM · оплата в рублях — оплата в рублях, OpenAI-совместимый API">
-<meta name="twitter:description" content="API-доступ к 6 языковым моделям по единой ставке за 1M токенов в рублях — на 50% ниже официального прайса провайдеров. OpenAI-совместимый endpoint, предоплаченный баланс, возврат неиспользованного остатка.">
+<meta name="twitter:title" content="LLM Access: доступ к языковым моделям по API, оплата в рублях">
+<meta name="twitter:description" content="Шесть языковых моделей по одному OpenAI-совместимому API. Цены вдвое ниже официального прайса провайдеров, оплата в рублях через СБП или картой, возврат неиспользованного остатка.">
 <meta name="twitter:image" content="https://llm-access.ru/og.svg">
 </head>
 <body>
@@ -25,7 +26,7 @@
 <header class="site-header">
   <div class="container">
     <a class="brand" href="index.html">
-      <span class="brand-mark">LLM<span class="slash"> </span>Access</span>
+      <span class="brand-mark">LLM Access</span>
       <span class="brand-sub">Доступ к LLM · оплата в рублях</span>
     </a>
     <nav class="nav" aria-label="Основная навигация">
@@ -33,386 +34,222 @@
       <a href="docs.html">Документация</a>
       <a href="offer.html">Оферта</a>
       <a href="contacts.html">Контакты</a>
-      <a class="nav-cta" href="#topup">Пополнить баланс</a>
+      <a class="nav-cta" href="prices.html#topup">Пополнить баланс</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-  <!-- 1. Hero -->
   <section class="hero">
-    <div class="container">
-      <p class="eyebrow">Доступ к LLM · оплата в рублях · 6 моделей</p>
-      <h1>Один API-ключ. 6 моделей. Оплата в рублях.</h1>
-      <p class="lead">
-        Программное обеспечение для доступа к языковым моделям по API: предоплаченный баланс
-        в рублях, единая ставка за 1&nbsp;000&nbsp;000 токенов, OpenAI-совместимый endpoint.
-        Доступ из России без зарубежных аккаунтов и карт. Оплата в рублях — СБП или российской картой. Если доступ вам
-        не подошёл — неиспользованный остаток возвращается по запросу.
-      </p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="prices.html">Цены за 1M токенов</a>
-        <a class="btn btn-ghost" href="docs.html">Документация API</a>
-      </div>
-
-      <ul class="facts">
-        <li><strong>Баланс в рублях.</strong> Пополнение от 1&nbsp;000&nbsp;₽, списание по факту использования — по токенам, с точностью до запроса.</li>
-        <li><strong>Оплата по текущим ставкам.</strong> Пополнение — авансовый платёж. Цена за 1M входных и 1M выходных токенов опубликована на странице&nbsp;«Цены»; о любом изменении ставок предупреждаем за 14&nbsp;дней.</li>
-        <li><strong>Возврат остатка.</strong> Неиспользованный баланс возвращается полностью по запросу, за вычетом эквайринговой комиссии. Отработанные токены не возвращаются.</li>
-      </ul>
+    <h1>Шесть языковых моделей по API, вдвое дешевле официального прайса.</h1>
+    <p class="lead">
+      Один ключ и один адрес API. Пополняете баланс рублями через СБП или картой, получаете
+      ключ в Telegram в течение рабочего дня и работаете. Без зарубежных аккаунтов и карт.
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://t.me/leshchenko1979">Написать оператору</a>
+      <a class="btn btn-ghost" href="#prices">Цены за 1M токенов</a>
     </div>
   </section>
 
-  <!-- 1b. Что покупает 1 000 ₽: крупная типографика + цифры по моделям -->
-  <section class="section" id="value">
-    <div class="container">
-      <div class="bigfig">
-        <div>
-          <p class="bigfig-eyebrow">Что покупает 1 000 ₽</p>
-          <p class="bigfig-eq">1&nbsp;000&nbsp;₽ ≈ 239,8&nbsp;млн входных токенов</p>
-          <p class="bigfig-alt">
-            Столько входных токенов дают <code>gpt-6-luna</code> и <code>claude-haiku-5-5</code> —
-            самая низкая ставка в каталоге: 4,17&nbsp;₽ за 1M входных. Того же 1&nbsp;000&nbsp;₽
-            хватит на 47,9&nbsp;млн выходных токенов этих моделей.
-          </p>
+  <section class="section" id="calc">
+    <h2>Сколько токенов на 1 000 ₽</h2>
+    <p class="section-head">
+      Минимальное пополнение: 1 000 ₽. Цифры ниже — два крайних случая: сколько покроет эта
+      сумма, если расходовать её только на вход или только на выход.
+    </p>
+
+    <fieldset class="calc-field">
+      <legend>Модель</legend>
+      <input class="calc-in" type="radio" name="calc" id="calc-1" checked>
+      <input class="calc-in" type="radio" name="calc" id="calc-2">
+      <input class="calc-in" type="radio" name="calc" id="calc-3">
+      <input class="calc-in" type="radio" name="calc" id="calc-4">
+      <input class="calc-in" type="radio" name="calc" id="calc-5">
+      <input class="calc-in" type="radio" name="calc" id="calc-6">
+
+      <div class="calc-tabs">
+        <label for="calc-1">deepseek-v4.1-flash</label>
+        <label for="calc-2">gpt-6-luna</label>
+        <label for="calc-3">gpt-6.1-terra</label>
+        <label for="calc-4">claude-haiku-5-5</label>
+        <label for="calc-5">claude-sonnet-5-5</label>
+        <label for="calc-6">gemini-3.8-flash-high</label>
+      </div>
+
+      <div class="calc-panels">
+        <div class="calc-panel" data-for="calc-1">
+          <p class="calc-model">Модель: deepseek-v4.1-flash</p>
+          <dl class="calc-out">
+            <div><dt>входных токенов</dt><dd>159,7 млн</dd></div>
+            <div><dt>выходных токенов</dt><dd>40,0 млн</dd></div>
+          </dl>
+          <p class="calc-rates">Вход 6,26 ₽ / 1M · выход 25,03 ₽ / 1M · кэш-вход 0,626 ₽ / 1M</p>
         </div>
-        <div class="bigfig-side">
-          <p class="bf-title">1 000 ₽ = млн токенов, вход / выход</p>
-          <ul class="bf-list">
-            <li><span class="bf-id">deepseek-v4.1-flash</span><span class="bf-nums">159,7 / 40,0</span></li>
-            <li><span class="bf-id">gpt-6-luna</span><span class="bf-nums">239,8 / 47,9</span></li>
-            <li><span class="bf-id">gpt-6.1-terra</span><span class="bf-nums">24,0 / 4,8</span></li>
-            <li><span class="bf-id">claude-haiku-5-5</span><span class="bf-nums">239,8 / 47,9</span></li>
-            <li><span class="bf-id">claude-sonnet-5-5</span><span class="bf-nums">12,0 / 2,4</span></li>
-            <li><span class="bf-id">gemini-3.8-flash-high</span><span class="bf-nums">32,0 / 6,4</span></li>
-          </ul>
+
+        <div class="calc-panel" data-for="calc-2">
+          <p class="calc-model">Модель: gpt-6-luna</p>
+          <dl class="calc-out">
+            <div><dt>входных токенов</dt><dd>239,8 млн</dd></div>
+            <div><dt>выходных токенов</dt><dd>47,9 млн</dd></div>
+          </dl>
+          <p class="calc-rates">Вход 4,17 ₽ / 1M · выход 20,86 ₽ / 1M · кэш-вход 0,417 ₽ / 1M</p>
+        </div>
+
+        <div class="calc-panel" data-for="calc-3">
+          <p class="calc-model">Модель: gpt-6.1-terra</p>
+          <dl class="calc-out">
+            <div><dt>входных токенов</dt><dd>24,0 млн</dd></div>
+            <div><dt>выходных токенов</dt><dd>4,8 млн</dd></div>
+          </dl>
+          <p class="calc-rates">Вход 41,72 ₽ / 1M · выход 208,61 ₽ / 1M · кэш-вход 4,172 ₽ / 1M</p>
+        </div>
+
+        <div class="calc-panel" data-for="calc-4">
+          <p class="calc-model">Модель: claude-haiku-5-5</p>
+          <dl class="calc-out">
+            <div><dt>входных токенов</dt><dd>239,8 млн</dd></div>
+            <div><dt>выходных токенов</dt><dd>47,9 млн</dd></div>
+          </dl>
+          <p class="calc-rates">Вход 4,17 ₽ / 1M · выход 20,86 ₽ / 1M · кэш-вход 0,417 ₽ / 1M</p>
+        </div>
+
+        <div class="calc-panel" data-for="calc-5">
+          <p class="calc-model">Модель: claude-sonnet-5-5</p>
+          <dl class="calc-out">
+            <div><dt>входных токенов</dt><dd>12,0 млн</dd></div>
+            <div><dt>выходных токенов</dt><dd>2,4 млн</dd></div>
+          </dl>
+          <p class="calc-rates">Вход 83,45 ₽ / 1M · выход 417,23 ₽ / 1M · кэш-вход 8,345 ₽ / 1M</p>
+        </div>
+
+        <div class="calc-panel" data-for="calc-6">
+          <p class="calc-model">Модель: gemini-3.8-flash-high</p>
+          <dl class="calc-out">
+            <div><dt>входных токенов</dt><dd>32,0 млн</dd></div>
+            <div><dt>выходных токенов</dt><dd>6,4 млн</dd></div>
+          </dl>
+          <p class="calc-rates">Вход 31,29 ₽ / 1M · выход 156,46 ₽ / 1M · кэш-вход 3,129 ₽ / 1M</p>
         </div>
       </div>
-    </div>
+    </fieldset>
   </section>
 
-  <!-- 2. Каталог: 6 моделей; карточки ниже — витрина, полный прайс на /prices.html -->
-  <section class="section" id="catalog">
-    <div class="container">
-      <div class="section-head">
-        <h2>Каталог: 6 моделей, −50% от официального прайса</h2>
-        <p>Это весь каталог — 6 моделей. Цена за 1M токенов в рублях — на 50% ниже официального прайса провайдеров; тарификация по факту использования. Ни абонентской платы, ни планов с обязательным объёмом.</p>
-      </div>
-
-      <ul class="cards cards--dense">
-        <li class="model-card">
-          <span class="model-id">deepseek-v4.1-flash</span>
-          <span class="pill">DeepSeek, дешёвый</span>
-          <div class="price-pair">
-            <div class="p"><span class="price-label">вход</span><span class="price-value">6,26</span><span class="price-unit">₽ / 1M</span></div>
-            <div class="p"><span class="price-label">выход</span><span class="price-value">25,03</span><span class="price-unit">₽ / 1M</span></div>
-          </div>
-          <p class="model-hint">1 000 ₽ ≈ <span class="mono">159,7 млн</span> входных или <span class="mono">40,0 млн</span> выходных токенов.</p>
-        </li>
-        <li class="model-card">
-          <span class="model-id">gpt-6-luna</span>
-          <span class="pill pill--accent">самая низкая цена</span>
-          <div class="price-pair">
-            <div class="p"><span class="price-label">вход</span><span class="price-value">4,17</span><span class="price-unit">₽ / 1M</span></div>
-            <div class="p"><span class="price-label">выход</span><span class="price-value">20,86</span><span class="price-unit">₽ / 1M</span></div>
-          </div>
-          <p class="model-hint">1 000 ₽ ≈ <span class="mono">239,8 млн</span> входных или <span class="mono">47,9 млн</span> выходных токенов.</p>
-        </li>
-        <li class="model-card">
-          <span class="model-id">gpt-6.1-terra</span>
-          <span class="pill">GPT 6.1, средний</span>
-          <div class="price-pair">
-            <div class="p"><span class="price-label">вход</span><span class="price-value">41,72</span><span class="price-unit">₽ / 1M</span></div>
-            <div class="p"><span class="price-label">выход</span><span class="price-value">208,61</span><span class="price-unit">₽ / 1M</span></div>
-          </div>
-          <p class="model-hint">1 000 ₽ ≈ <span class="mono">24,0 млн</span> входных или <span class="mono">4,8 млн</span> выходных токенов.</p>
-        </li>
-        <li class="model-card">
-          <span class="model-id">claude-haiku-5-5</span>
-          <span class="pill">Claude, быстрый — та же цена</span>
-          <div class="price-pair">
-            <div class="p"><span class="price-label">вход</span><span class="price-value">4,17</span><span class="price-unit">₽ / 1M</span></div>
-            <div class="p"><span class="price-label">выход</span><span class="price-value">20,86</span><span class="price-unit">₽ / 1M</span></div>
-          </div>
-          <p class="model-hint">1 000 ₽ ≈ <span class="mono">239,8 млн</span> входных или <span class="mono">47,9 млн</span> выходных токенов.</p>
-        </li>
-        <li class="model-card">
-          <span class="model-id">claude-sonnet-5-5</span>
-          <span class="pill">Claude, средний</span>
-          <div class="price-pair">
-            <div class="p"><span class="price-label">вход</span><span class="price-value">83,45</span><span class="price-unit">₽ / 1M</span></div>
-            <div class="p"><span class="price-label">выход</span><span class="price-value">417,23</span><span class="price-unit">₽ / 1M</span></div>
-          </div>
-          <p class="model-hint">1 000 ₽ ≈ <span class="mono">12,0 млн</span> входных или <span class="mono">2,4 млн</span> выходных токенов.</p>
-        </li>
-        <li class="model-card">
-          <span class="model-id">gemini-3.8-flash-high</span>
-          <span class="pill">Gemini, длинный контекст</span>
-          <div class="price-pair">
-            <div class="p"><span class="price-label">вход</span><span class="price-value">31,29</span><span class="price-unit">₽ / 1M</span></div>
-            <div class="p"><span class="price-label">выход</span><span class="price-value">156,46</span><span class="price-unit">₽ / 1M</span></div>
-          </div>
-          <p class="model-hint">1 000 ₽ ≈ <span class="mono">32,0 млн</span> входных или <span class="mono">6,4 млн</span> выходных токенов.</p>
-        </li>
-      </ul>
-
-      <h3 style="margin-top:32px">Что входит в сервис</h3>
-      <ul class="plain-list">
-        <li><strong>OpenAI-совместимый endpoint.</strong> Один адрес <code>/v1/chat/completions</code> и один заголовок <code>Authorization: Bearer sk-…</code> — подключается любой клиент, умеющий OpenAI-формат.</li>
-        <li><strong>Кэш-токены — 10% цены входа.</strong> Повторяющийся контекст (системный промпт, документ, история) тарифицируется по 0,1 от входной ставки, без настройки.</li>
-        <li><strong>Журнал запросов и суммы.</strong> По аккаунту ведётся журнал: каждый запрос — модель, токены, стоимость в рублях. Журнал выдаётся вместе с доступом или по запросу в пилоте, выгружается файлом и сверяется с движением баланса.</li>
-        <li><strong>Ключ и баланс.</strong> Ключ <code>sk-…</code> оператор выдаёт в Telegram после зачисления баланса; перевыпуск — по запросу. Электронный чек — на почту.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 3. Цены -->
   <section class="section" id="prices">
-    <div class="container">
-      <div class="section-head">
-        <h2>Цены за 1M токенов</h2>
-        <p>Единица тарификации — 1&nbsp;000&nbsp;000 токенов. Входные и выходные токены считаются по отдельной ставке. Цены в рублях, единые для всех клиентов.</p>
-      </div>
-
-      <!-- G1: цена против официального прайса и медианы рынка -->
-      <figure class="viz">
-        <svg class="viz-svg" viewBox="0 0 440 156" role="img" aria-labelledby="viz1-t viz1-d">
-          <title id="viz1-t">Цена за 1M входных токенов класса Claude-Opus: официальный прайс 333,8 ₽, медиана рынка 333,8 ₽, LLM Access 166,89 ₽</title>
-          <desc id="viz1-d">Три горизонтальные полосы: официальный прайс — полная ширина, медиана рынка — та же полная ширина, LLM Access — половина ширины, отметка −50%.</desc>
-          <rect class="viz-track" x="0" y="24" width="440" height="18" rx="4"/>
-          <rect class="viz-bar--list" x="0" y="24" width="440" height="18" rx="4"/>
-          <text class="viz-lab" x="0" y="15">Официальный прайс провайдера</text>
-          <text class="viz-val" x="440" y="15" text-anchor="end">333,8 ₽ / 1M</text>
-          <rect class="viz-track" x="0" y="77" width="440" height="18" rx="4"/>
-          <rect class="viz-bar--list" x="0" y="77" width="440" height="18" rx="4"/>
-          <text class="viz-lab" x="0" y="68">Медиана рынка — столько же</text>
-          <text class="viz-val" x="440" y="68" text-anchor="end">333,8 ₽ / 1M</text>
-          <rect class="viz-track" x="0" y="130" width="440" height="18" rx="4"/>
-          <rect class="viz-bar--our" x="0" y="130" width="220" height="18" rx="4"/>
-          <text class="viz-lab" x="0" y="121">Мы — LLM Access</text>
-          <text class="viz-val viz-val--accent" x="440" y="121" text-anchor="end">166,89 ₽ / 1M</text>
-          <line class="viz-half" x1="220" y1="20" x2="220" y2="152"/>
-          <text class="viz-mark" x="228" y="144">−50%</text>
-        </svg>
-        <figcaption class="viz-cap">
-          Класс Claude-Opus (в витрину 6 моделей не входит), входные токены, ₽ за 1M:
-          официальный прайс провайдера — 333,8 ₽, медиана рынка — столько же;
-          наша цена — 166,89 ₽, вдвое ниже.
-        </figcaption>
-      </figure>
-
-      <div class="table-wrap">
-        <table class="table--wide">
-          <caption>Тариф LLM Access, ₽ за 1M токенов — −50% от официального прайса провайдеров (действует с 21.12.2026)</caption>
-          <thead>
-            <tr>
-              <th scope="col">Модель (<code>model</code>)</th>
-              <th scope="col" class="num">Вход, ₽</th>
-              <th scope="col" class="num">Выход, ₽</th>
-              <th scope="col" class="num">Кэш-вход, ₽</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row"><code>deepseek-v4.1-flash</code></th>
-              <td class="num">6,26</td>
-              <td class="num">25,03</td>
-              <td class="num">0,626</td>
-            </tr>
-            <tr>
-              <th scope="row"><code>gpt-6-luna</code></th>
-              <td class="num">4,17</td>
-              <td class="num">20,86</td>
-              <td class="num">0,417</td>
-            </tr>
-            <tr>
-              <th scope="row"><code>gpt-6.1-terra</code></th>
-              <td class="num">41,72</td>
-              <td class="num">208,61</td>
-              <td class="num">4,172</td>
-            </tr>
-            <tr>
-              <th scope="row"><code>claude-haiku-5-5</code></th>
-              <td class="num">4,17</td>
-              <td class="num">20,86</td>
-              <td class="num">0,417</td>
-            </tr>
-            <tr>
-              <th scope="row"><code>claude-sonnet-5-5</code></th>
-              <td class="num">83,45</td>
-              <td class="num">417,23</td>
-              <td class="num">8,345</td>
-            </tr>
-            <tr>
-              <th scope="row"><code>gemini-3.8-flash-high</code></th>
-              <td class="num">31,29</td>
-              <td class="num">156,46</td>
-              <td class="num">3,129</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="table-note">
-        Кэш-вход — ставка за 1M закэшированных входных токенов: 10% от цены входа.
-        Полная таблица, примеры расчёта и что покупает 1&nbsp;000&nbsp;₽ — на странице <a href="prices.html">«Цены»</a>.
-      </p>
+    <h2>Цены</h2>
+    <div class="table-wrap">
+      <table class="receipt-table table--wide">
+        <caption>Тариф LLM Access, ₽ за 1M токенов, вдвое ниже официального прайса провайдеров. Действует с 21.12.2026.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Модель</th>
+            <th scope="col" class="num">Вход</th>
+            <th scope="col" class="num">Выход</th>
+            <th scope="col" class="num">Кэш</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><code>deepseek-v4.1-flash</code></th>
+            <td class="num" data-label="вход">6,26</td>
+            <td class="num" data-label="выход">25,03</td>
+            <td class="num" data-label="кэш-вход">0,626</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>gpt-6-luna</code></th>
+            <td class="num" data-label="вход">4,17</td>
+            <td class="num" data-label="выход">20,86</td>
+            <td class="num" data-label="кэш-вход">0,417</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>gpt-6.1-terra</code></th>
+            <td class="num" data-label="вход">41,72</td>
+            <td class="num" data-label="выход">208,61</td>
+            <td class="num" data-label="кэш-вход">4,172</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>claude-haiku-5-5</code></th>
+            <td class="num" data-label="вход">4,17</td>
+            <td class="num" data-label="выход">20,86</td>
+            <td class="num" data-label="кэш-вход">0,417</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>claude-sonnet-5-5</code></th>
+            <td class="num" data-label="вход">83,45</td>
+            <td class="num" data-label="выход">417,23</td>
+            <td class="num" data-label="кэш-вход">8,345</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>gemini-3.8-flash-high</code></th>
+            <td class="num" data-label="вход">31,29</td>
+            <td class="num" data-label="выход">156,46</td>
+            <td class="num" data-label="кэш-вход">3,129</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
+    <p class="table-note">
+      Кэш-вход: 10% цены входа. Применяется автоматически, когда начало запроса повторяет уже
+      отправленный контекст.
+    </p>
+    <p class="table-note">
+      Списание идёт по ставкам, действующим в день обработки запроса. Об изменении ставок
+      предупреждаем за 14 дней. Способы оплаты и условия возврата: на странице
+      <a href="prices.html">«Цены»</a>.
+    </p>
   </section>
 
-  <!-- 4. Как это работает -->
   <section class="section" id="how">
-    <div class="container">
-      <div class="section-head">
-        <h2>Как это работает</h2>
-        <p>Три шага от оплаты до первого запроса. В пилоте ключ и баланс по вашей заявке выдаёт оператор — после подтверждения оплаты, в течение рабочего дня.</p>
-      </div>
-      <ol class="steps">
-        <li class="step">
-          <div class="step-top">
-            <span class="step-num">ШАГ 01</span>
-            <span class="step-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24">
-                <rect class="ico-stroke" x="2.5" y="5.5" width="19" height="13" rx="2.5"/>
-                <path class="ico-stroke" d="M7 12h.01M11 12h.01"/>
-                <path class="ico-stroke" d="M15.5 9.2v5.6M15.5 9.2h2a1.7 1.7 0 0 1 0 3.4h-2M15.5 14.8h2.6"/>
-              </svg>
-            </span>
-          </div>
-          <h3>Оплатите в рублях через СБП</h3>
-          <p>От 1&nbsp;000&nbsp;₽, по номеру телефона в приложении банка. После подтверждения платежа оператор зачисляет баланс на ваш аккаунт в течение рабочего дня; электронный чек приходит на почту.</p>
-        </li>
-        <li class="step">
-          <div class="step-top">
-            <span class="step-num">ШАГ 02</span>
-            <span class="step-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24">
-                <circle class="ico-stroke" cx="8" cy="12" r="4"/>
-                <path class="ico-stroke" d="M12 12h9M17.5 12v3.5M20.5 12v3"/>
-              </svg>
-            </span>
-          </div>
-          <h3>Оператор выдаёт ключ в течение рабочего дня</h3>
-          <p>Ключ вида <code>sk-…</code> оператор выдаёт вам в Telegram после зачисления баланса — в течение рабочего дня. Ключ видно только вам; перевыпуск — по запросу, в течение рабочего дня.</p>
-        </li>
-        <li class="step">
-          <div class="step-top">
-            <span class="step-num">ШАГ 03</span>
-            <span class="step-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24">
-                <path class="ico-stroke" d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/>
-              </svg>
-            </span>
-          </div>
-          <h3>Один ключ — и клиент подключён</h3>
-          <p>Ключ OpenAI-совместимый: base URL <code>https://api-gateway.l1979.ru/v1</code> и заголовок <code>Authorization: Bearer sk-…</code>. Укажите его в своём инструменте и выбирайте модель из каталога. Протокол Anthropic — уточните у поддержки до подключения. Примеры — в <a href="docs.html">документации</a>.</p>
-        </li>
-      </ol>
-
-      <p class="chips-label">Работает в клиентах, которые поддерживают OpenAI-совместимый API:</p>
-      <ul class="chips">
-        <li class="pill">Cursor</li>
-        <li class="pill">Cline</li>
-        <li class="pill">Claude Code</li>
-        <li class="pill">Continue</li>
-        <li class="pill">curl</li>
-        <li class="pill">Python SDK</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 5. Гарантия -->
-  <section class="section" id="guarantee">
-    <div class="container">
-      <div class="callout">
-        <div class="seal-row">
-          <svg class="seal-svg" viewBox="0 0 200 200" role="img" aria-labelledby="seal1-t seal1-d">
-            <title id="seal1-t">Печать гарантии LLM Access</title>
-            <desc id="seal1-d">Круглая печать: «Гарантия. Возврат остатка. Не работает — вернём деньги».</desc>
-            <circle class="seal-ring" cx="100" cy="100" r="92"/>
-            <circle class="seal-ring-in" cx="100" cy="100" r="82"/>
-            <text class="seal-kicker" x="100" y="42" text-anchor="middle">ГАРАНТИЯ</text>
-            <circle class="seal-med" cx="100" cy="86" r="23"/>
-            <path class="seal-check" d="M89 86 l8 8 l15 -17"/>
-            <text class="seal-kicker--sub" x="100" y="124" text-anchor="middle">ВОЗВРАТ ОСТАТКА</text>
-            <text class="seal-line" x="100" y="146" text-anchor="middle">не работает —</text>
-            <text class="seal-line seal-line--accent" x="100" y="163" text-anchor="middle">вернём деньги</text>
-          </svg>
-          <div class="seal-copy">
-            <h2>Гарантия: возвращаем неиспользованный остаток</h2>
-            <p>
-              <strong>Не работает — вернём деньги:</strong> неиспользованный остаток баланса возвращается
-              полностью по заявлению. Достаточно направить его на <span class="mono">leshchenko@gmail.com</span>
-              из адреса, на который зарегистрирован аккаунт.
-            </p>
-          </div>
-        </div>
-        <ul>
-          <li>Возврат — только неиспользованный остаток баланса; <strong>потраченные токены не возвращаются</strong>.</li>
-          <li>Из суммы возврата удерживается только фактическая эквайринговая комиссия платёжной системы.</li>
-          <li>Срок рассмотрения заявления — 10 календарных дней, срок перечисления — до 30 календарных дней с даты одобрения.</li>
-          <li>Порядок и условия — раздел 6 <a href="offer.html">публичной оферты</a>.</li>
-        </ul>
+    <h2>Как это работает</h2>
+    <ol class="steps">
+      <li>
+        <h3>Напишите оператору</h3>
         <p>
-          Это не «пробный период» и не промо-условие: возврат остатка — постоянное условие договора
-          для любого пополнения.
+          В <a href="https://t.me/leshchenko1979">Telegram</a> или на
+          <a href="mailto:leshchenko@gmail.com">leshchenko@gmail.com</a>: сколько пополняете.
+          Этого достаточно, чтобы начать.
         </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Пополнение баланса: заглушка платёжной формы -->
-  <section class="section" id="topup">
-    <div class="container">
-      <div class="section-head">
-        <h2>Пополнить баланс</h2>
-        <p>Минимальный платёж — 1&nbsp;000&nbsp;₽. Баланс зачисляется на ваш аккаунт; ключ выдаёт оператор после зачисления баланса.</p>
-      </div>
-
-      <form class="topup" action="#" method="get" data-payment-stub="yookassa">
-        <!-- ЮKassa widget mounts here after approval -->
-        <fieldset>
-          <legend>Сумма пополнения</legend>
-          <div class="amounts">
-            <label class="amount">
-              <input type="radio" name="amount" value="1000" checked>
-              <span class="amount-label">1 000 ₽</span>
-            </label>
-            <label class="amount">
-              <input type="radio" name="amount" value="3000">
-              <span class="amount-label">3 000 ₽</span>
-            </label>
-            <label class="amount">
-              <input type="radio" name="amount" value="10000">
-              <span class="amount-label">10 000 ₽</span>
-            </label>
-          </div>
-        </fieldset>
-        <button class="btn btn-primary" type="button" disabled aria-disabled="true">Оплата подключается</button>
-        <p class="form-hint">
-          Онлайн-оплата (СБП, банковские карты) подключается. До подключения счёт на оплату
-          выставляется вручную: напишите на <span class="mono">leshchenko@gmail.com</span> и укажите сумму.
-        </p>
-      </form>
-    </div>
-  </section>
-
-  <!-- 7. CTA -->
-  <section class="section">
-    <div class="container">
-      <div class="callout callout--plain">
-        <h2>Начните с документации</h2>
+      </li>
+      <li>
+        <h3>Оплатите в рублях</h3>
         <p>
-          Один запрос через <code>curl</code> проверяет всё: формат, ключ, тарификацию.
-          Если понадобится помощь — <a href="contacts.html">контакты</a> и
-          <a href="claim.html">порядок претензий</a>.
+          СБП, основной способ, или карта РФ. Электронный чек приходит на почту, которую вы
+          указали при оплате.
         </p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="docs.html">Открыть документацию</a>
-          <a class="btn btn-ghost" href="offer.html">Публичная оферта</a>
-        </div>
-      </div>
-    </div>
+      </li>
+      <li>
+        <h3>Получите ключ и баланс</h3>
+        <p>
+          Ключ вида <code>sk-…</code> оператор выдаёт в Telegram в течение рабочего дня. Дальше
+          один запрос через <code>curl</code>, пример в <a href="docs.html">документации</a>.
+        </p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="facts">
+    <h2>Что важно знать</h2>
+    <ul class="receipt-list">
+      <li><strong>Пополнение — это авансовый платёж, а не покупка токенов.</strong> Списание идёт по текущим ставкам, по факту запросов.</li>
+      <li><strong>Об изменении ставок предупреждаем за 14 дней.</strong> Не подошло: неиспользованный остаток вернём.</li>
+      <li><strong>Неиспользованный остаток возвращается по заявлению</strong> за вычетом эквайринговой комиссии. Потраченные токены не возвращаются.</li>
+      <li><strong>Ключ и баланс выдаёт оператор в Telegram в течение рабочего дня.</strong> Самостоятельной регистрации пока нет.</li>
+      <li><strong>Минимальное пополнение: 1 000 ₽.</strong></li>
+      <li><strong>Кэш-вход: 10% цены входа.</strong> Применяется автоматически.</li>
+    </ul>
+  </section>
+
+  <section class="section close">
+    <h2>Начните с одного запроса</h2>
+    <p>
+      Первый запрос через <code>curl</code> проверяет формат, ключ и тарификацию. Адрес API,
+      пример на Python и настройка Cursor, Cline, Claude Code и Continue собраны в одном месте.
+    </p>
+    <p class="close-links">
+      <a href="docs.html">Документация API</a>
+      <a href="offer.html">Оферта</a>
+    </p>
   </section>
 
 </main>
@@ -429,7 +266,7 @@
       <a href="contacts.html">Контакты и реквизиты</a>
     </nav>
     <p class="footer-note">
-      Доступ к LLM · оплата в рублях. Цены в рублях за 1M токенов. Условия оказания — в публичной оферте.
+      Доступ к LLM · оплата в рублях. Цены в рублях за 1M токенов. Условия оказания в публичной оферте.
     </p>
   </div>
 </footer>

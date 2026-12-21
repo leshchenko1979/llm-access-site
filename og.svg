@@ -1,22 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-t og-d">
-  <title id="og-t">LLM Access — доступ к LLM, оплата в рублях, −50% от официального прайса</title>
-  <desc id="og-d">Превью ссылки: LLM Access. Доступ к LLM, оплата в рублях. −50% от официального прайса провайдеров. Пример цены: gpt-6-luna — 4,17 ₽ за 1M входных токенов.</desc>
+  <title id="og-t">LLM Access: доступ к LLM, оплата в рублях, −50% от прайса провайдеров</title>
+  <desc id="og-d">Тёмный стол, на нём узкая кассовая лента: LLM ACCESS, Доступ к LLM и оплата в рублях, −50% от прайса провайдеров, от 1 000 ₽.</desc>
 
-  <rect width="1200" height="630" fill="#0d1117"/>
-  <rect x="72" y="44" width="1056" height="542" rx="20" fill="#151b23" stroke="#2a3441" stroke-width="2"/>
+  <rect width="1200" height="630" fill="#16211F"/>
 
-  <text x="112" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="700" fill="#e6edf3">LLM<tspan fill="#4fb3ff"> </tspan>Access</text>
-  <text x="112" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#708093">Доступ к LLM · оплата в рублях</text>
+  <g>
+    <rect x="330" y="40" width="540" height="550" fill="#F7F5EF"/>
+    <polygon points="330,40 339,28 348,40 357,28 366,40 375,28 384,40 393,28 402,40 411,28 420,40 429,28 438,40 447,28 456,40 465,28 474,40 483,28 492,40 501,28 510,40 519,28 528,40 537,28 546,40 555,28 564,40 573,28 582,40 591,28 600,40 609,28 618,40 627,28 636,40 645,28 654,40 663,28 672,40 681,28 690,40 699,28 708,40 717,28 726,40 735,28 744,40 753,28 762,40 771,28 780,40 789,28 798,40 807,28 816,40 825,28 834,40 843,28 852,40 861,28 870,40" fill="#16211F"/>
+    <polygon points="330,590 339,602 348,590 357,602 366,590 375,602 384,590 393,602 402,590 411,602 420,590 429,602 438,590 447,602 456,590 465,602 474,590 483,602 492,590 501,602 510,590 519,602 528,590 537,602 546,590 555,602 564,590 573,602 582,590 591,602 600,590 609,602 618,590 627,602 636,590 645,602 654,590 663,602 672,590 681,602 690,590 699,602 708,590 717,602 726,590 735,602 744,590 753,602 762,590 771,602 780,590 789,602 798,590 807,602 816,590 825,602 834,590 843,602 852,590 861,602 870,590" fill="#16211F"/>
+  </g>
 
-  <text x="104" y="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="196" font-weight="700" letter-spacing="-8" fill="#4fb3ff">−50%</text>
-  <text x="112" y="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="34" font-weight="600" fill="#e6edf3">от официального прайса провайдеров</text>
-  <text x="112" y="426" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" fill="#98a6b5">6 моделей · один API-ключ · оплата в рублях через СБП</text>
+  <g font-family="'PT Mono', ui-monospace, Menlo, Consolas, monospace" fill="#141414">
+    <text x="372" y="104" font-size="32" font-weight="700" letter-spacing="1">LLM ACCESS</text>
+    <text x="372" y="132" font-size="15" fill="#5A5F57">Доступ к LLM · оплата в рублях</text>
+    <line x1="372" y1="150" x2="828" y2="150" stroke="#141414" stroke-width="3"/>
+    <line x1="372" y1="157" x2="828" y2="157" stroke="#141414" stroke-width="1"/>
 
-  <rect x="104" y="458" width="992" height="100" rx="12" fill="#1b2330" stroke="#2a3441"/>
-  <text x="132" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#e6edf3">gpt-6-luna</text>
-  <text x="352" y="498" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" fill="#98a6b5">4,17 ₽ / 1M входных · 20,86 ₽ / 1M выходных</text>
-  <text x="132" y="536" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#4fb3ff">1 000 ₽ ≈ 239,8 млн входных токенов</text>
+    <text x="372" y="252" font-size="104" font-weight="700">−50%</text>
+    <text x="372" y="288" font-size="18" fill="#5A5F57">от прайса провайдеров</text>
+    <text x="372" y="334" font-size="18">6 моделей · один ключ API</text>
+    <text x="372" y="362" font-size="18">оплата в рублях через СБП</text>
 
-  <text x="112" y="612" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#708093">llm-access.ru</text>
-  <text x="1088" y="612" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" fill="#98a6b5">возврат неиспользованного остатка</text>
+    <line x1="372" y1="398" x2="828" y2="398" stroke="#141414" stroke-width="1" stroke-dasharray="5 5"/>
+
+    <text x="372" y="452" font-size="38" font-weight="700">от 1 000 ₽</text>
+    <text x="372" y="480" font-size="15" fill="#5A5F57">минимальное пополнение</text>
+
+    <line x1="372" y1="508" x2="828" y2="508" stroke="#141414" stroke-width="3"/>
+    <line x1="372" y1="515" x2="828" y2="515" stroke="#141414" stroke-width="1"/>
+
+    <text x="372" y="548" font-size="14" fill="#5A5F57">llm-access.ru</text>
+  </g>
+
+  <g transform="rotate(-5 690 462)">
+    <rect x="612" y="432" width="196" height="58" fill="none" stroke="#C8321E" stroke-width="3" rx="2"/>
+    <text x="710" y="470" text-anchor="middle" font-family="'PT Mono', ui-monospace, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#C8321E">ОПЛАТА В ₽</text>
+  </g>
 </svg>
