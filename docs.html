@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Документация API — OpenAI-совместимый endpoint</title>
+<meta name="description" content="Документация API: OpenAI-совместимый /v1/chat/completions, заголовок Authorization: Bearer sk-..., примеры на curl и Python, настройка Cursor, Cline, Claude Code и Continue.">
+<link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LLM Access">
+<meta property="og:title" content="Документация API — OpenAI-совместимый endpoint">
+<meta property="og:description" content="Документация API: OpenAI-совместимый /v1/chat/completions, заголовок Authorization: Bearer sk-..., примеры на curl и Python, настройка Cursor, Cline, Claude Code и Continue.">
+<meta property="og:url" content="https://llm-access.ru/docs.html">
+<meta property="og:image" content="https://llm-access.ru/og.svg">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Документация API — OpenAI-совместимый endpoint">
+<meta name="twitter:description" content="Документация API: OpenAI-совместимый /v1/chat/completions, заголовок Authorization: Bearer sk-..., примеры на curl и Python, настройка Cursor, Cline, Claude Code и Continue.">
+<meta name="twitter:image" content="https://llm-access.ru/og.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">LLM<span class="slash"> </span>Access</span>
+      <span class="brand-sub">Доступ к LLM · оплата в рублях</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="prices.html">Цены</a>
+      <a href="docs.html" aria-current="page">Документация</a>
+      <a href="offer.html">Оферта</a>
+      <a href="contacts.html">Контакты</a>
+      <a class="nav-cta" href="prices.html#topup">Пополнить баланс</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Главная</a> / Документация</p>
+      <p class="eyebrow">API v1 · OpenAI-совместимый</p>
+      <h1>Документация API</h1>
+      <p class="lead">
+        Один endpoint, один формат запроса, один заголовок авторизации. Подключается любой
+        клиент, который умеет работать с OpenAI Chat Completions.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="note">
+        <strong>Адрес хоста.</strong> Базовый адрес API — <code>https://api-gateway.l1979.ru/v1</code>.
+        Он одинаков для всех клиентов; если в сообщении с вашим ключом указан другой адрес —
+        используйте адрес из сообщения.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Параметры подключения</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr>
+              <th scope="row">Base URL</th>
+              <td><code>https://api-gateway.l1979.ru/v1</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Метод</th>
+              <td><code>POST /v1/chat/completions</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Заголовок авторизации</th>
+              <td><code>Authorization: Bearer sk-...</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Тело запроса / ответа</th>
+              <td>JSON, формат OpenAI Chat Completions</td>
+            </tr>
+            <tr>
+              <th scope="row">Модели</th>
+              <td>6 идентификаторов со страницы <a href="prices.html">«Цены»</a>, поле <code>model</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Тарификация</th>
+              <td>по токенам, в рублях, ставка за 1M входных и 1M выходных токенов</td>
+            </tr>
+            <tr>
+              <th scope="row">Ключ</th>
+              <td>выдаётся оператором после зачисления баланса (в течение рабочего дня), начинается с <code>sk-</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Запрос через curl</h2>
+        <p>Минимальный рабочий запрос. Замените адрес на рабочий и вставьте свой ключ.</p>
+      </div>
+      <div class="code">
+<pre><code>curl https://api-gateway.l1979.ru/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer sk-ВАШ_КЛЮЧ" \
+  -d '{
+    "model": "deepseek-v4.1-flash",
+    "messages": [
+      {"role": "system", "content": "You are a concise assistant."},
+      {"role": "user", "content": "Привет! Ответь одним предложением."}
+    ]
+  }'</code></pre>
+      </div>
+
+      <h3>Ответ</h3>
+      <div class="code">
+<pre><code>{
+  "id": "chatcmpl-...",
+  "object": "chat.completion",
+  "model": "deepseek-v4.1-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {"role": "assistant", "content": "Здравствуйте! Чем могу помочь?"},
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 9,
+    "total_tokens": 37
+  }
+}</code></pre>
+      </div>
+      <p class="table-note">
+        Поля <code>usage.prompt_tokens</code> и <code>usage.completion_tokens</code> — это те
+        токены, по которым считается списание. Стоимость запроса видна в журнале запросов вашего аккаунта (выдаётся с доступом, в пилоте — по запросу).
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Python через OpenAI SDK</h2>
+        <p>Установите пакет и укажите <code>base_url</code> и ключ. Остальной код не меняется.</p>
+      </div>
+      <div class="code">
+        <span class="code-label">pip</span>
+<pre><code>pip install openai</code></pre>
+      </div>
+      <div class="code">
+        <span class="code-label">python</span>
+<pre><code>from openai import OpenAI
+
+client = OpenAI(
+    base_url="https://api-gateway.l1979.ru/v1",
+    api_key="sk-ВАШ_КЛЮЧ",
+)
+
+resp = client.chat.completions.create(
+    model="deepseek-v4.1-flash",
+    messages=[
+        {"role": "system", "content": "You are a concise assistant."},
+        {"role": "user", "content": "Привет! Ответь одним предложением."},
+    ],
+)
+
+print(resp.choices[0].message.content)
+print(resp.usage.prompt_tokens, resp.usage.completion_tokens)</code></pre>
+      </div>
+      <p class="table-note">
+        Для стриминга добавьте <code>stream=True</code> и читайте дельты из
+        <code>chunk.choices[0].delta.content</code> — как в обычном OpenAI SDK.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Настройка клиентов</h2>
+        <p>Общий принцип один: подставьте base URL и ключ, затем выберите модель из каталога.
+        Проверьте название поля с адресом в своей версии клиента — оно может называться
+        «Base URL», «API Base» или «Override Base URL».</p>
+      </div>
+
+      <details open>
+        <summary>Cursor</summary>
+        <div class="details-body">
+          <ol>
+            <li>Откройте <strong>Settings → Models</strong>.</li>
+            <li>В разделе <strong>OpenAI API Key</strong> вставьте ключ <code>sk-…</code>.</li>
+            <li>Включите <strong>Override OpenAI Base URL</strong> и укажите <code>https://api-gateway.l1979.ru/v1</code>.</li>
+            <li>Нажмите <strong>Verify</strong>; в списке моделей добавьте <code>deepseek-v4.1-flash</code> (или другую из каталога) как custom model.</li>
+          </ol>
+          <p class="dim">Если модель не появилась в списке — добавьте её вручную в поле «Add model».</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Cline (расширение VS Code)</summary>
+        <div class="details-body">
+          <ol>
+            <li>Откройте панель Cline → значок шестерёнки → <strong>API Configuration</strong>.</li>
+            <li><strong>API Provider</strong>: <em>OpenAI Compatible</em>.</li>
+            <li><strong>Base URL</strong>: <code>https://api-gateway.l1979.ru/v1</code>.</li>
+            <li><strong>API Key</strong>: ваш ключ <code>sk-…</code>.</li>
+            <li><strong>Model ID</strong>: например <code>deepseek-v4.1-flash</code>.</li>
+            <li>Сохраните и отправьте тестовый запрос из чата Cline.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details>
+        <summary>Claude Code</summary>
+        <div class="details-body">
+          <p>
+            Claude Code настраивается через переменные окружения. Для OpenAI-совместимого
+            протокола используйте <code>OPENAI_BASE_URL</code>; если ваш клиент обращается
+            к Anthropic-совместимому протоколу — <code>ANTHROPIC_BASE_URL</code>.
+          </p>
+          <div class="code">
+            <span class="code-label">shell · OpenAI-совместимый base URL</span>
+<pre><code>export OPENAI_BASE_URL="https://api-gateway.l1979.ru/v1"
+export OPENAI_API_KEY="sk-ВАШ_КЛЮЧ"</code></pre>
+          </div>
+          <div class="code">
+            <span class="code-label">shell · Anthropic-совместимый base URL</span>
+<pre><code>export ANTHROPIC_BASE_URL="https://api-gateway.l1979.ru"
+export ANTHROPIC_AUTH_TOKEN="sk-ВАШ_КЛЮЧ"</code></pre>
+          </div>
+          <p class="note">
+            Anthropic-совместимый протокол в каталог пилота не входит: в продаже —
+            OpenAI-совместимый <code>/v1/chat/completions</code> и 6 моделей со страницы
+            <a href="prices.html">«Цены»</a>. Доступность <code>ANTHROPIC_BASE_URL</code>
+            уточните у поддержки до подключения.
+          </p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Continue (VS Code / JetBrains)</summary>
+        <div class="details-body">
+          <p>
+            В <code>~/.continue/config.yaml</code> добавьте модель в раздел <code>models</code>:
+          </p>
+          <div class="code">
+            <span class="code-label">~/.continue/config.yaml</span>
+<pre><code>models:
+  - name: LLM Access deepseek
+    provider: openai
+    model: deepseek-v4.1-flash
+    apiBase: https://api-gateway.l1979.ru/v1
+    apiKey: sk-ВАШ_КЛЮЧ
+    roles:
+      - chat
+      - edit</code></pre>
+          </div>
+          <p class="dim">
+            В старых версиях Continue используется <code>config.json</code> с полями
+            <code>apiBase</code> и <code>apiKey</code> — ключи те же.
+          </p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Ошибки и коды ответа</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Код / текст</th><th scope="col">Что значит</th><th scope="col">Что сделать</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><code>401 Unauthorized</code></th>
+              <td>ключ не передан или неверный</td>
+              <td>проверьте заголовок <code>Authorization: Bearer sk-…</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>402</code> / «insufficient balance»</th>
+              <td>недостаточно средств на балансе</td>
+              <td>пополнение баланса от 1 000 ₽: напишите на <span class="mono">leshchenko@gmail.com</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>404</code> на <code>/v1/...</code></th>
+              <td>неверный путь</td>
+              <td>base URL должен заканчиваться на <code>/v1</code>, путь — <code>/chat/completions</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>429</code></th>
+              <td>слишком много запросов подряд</td>
+              <td>повторите с паузой; при регулярных повторах напишите в поддержку</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>400</code>, «unknown model»</th>
+              <td>модель не найдена</td>
+              <td>сверьте идентификатор со страницей <a href="prices.html">«Цены»</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">
+        Если код ответа не описан здесь — пришлите <code>id</code> запроса и время в поддержку
+        на <span class="mono">leshchenko@gmail.com</span>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="callout callout--plain">
+        <h3>Нужен ключ?</h3>
+        <p>
+          Ключ вида <code>sk-…</code> оператор выдаёт после зачисления баланса — в течение рабочего дня;
+          минимальное пополнение — 1 000 ₽. Условия — в
+          <a href="offer.html">публичной оферте</a>, тариф — на странице
+          <a href="prices.html">«Цены»</a>.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="prices.html#topup">Пополнить баланс</a>
+          <a class="btn btn-ghost" href="contacts.html">Контакты</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-entity"><a href="contacts.html">ИП Лещенко Алексей Анатольевич</a> · ИНН 773671678516 · ОГРНИП 321774600372962</p>
+    <nav class="footer-links" aria-label="Документы">
+      <a href="prices.html">Цены</a>
+      <a href="docs.html">Документация</a>
+      <a href="offer.html">Оферта</a>
+      <a href="privacy.html">Политика обработки ПДн</a>
+      <a href="claim.html">Претензии</a>
+      <a href="contacts.html">Контакты и реквизиты</a>
+    </nav>
+    <p class="footer-note">
+      Доступ к LLM · оплата в рублях. Цены в рублях за 1M токенов. Условия оказания — в публичной оферте.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
